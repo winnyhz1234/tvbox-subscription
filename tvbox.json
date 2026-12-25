@@ -9,6 +9,15 @@
       "ext": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js"
     },
     {
+      "key": "豆瓣",
+      "name": "🔥公众号：聚玩盒",
+      "type": 3,
+      "api": "csp_DouDou",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "site_1",
       "name": "无尽资源",
       "type": 1,
