@@ -1,7 +1,6 @@
 {
   "sites": [
     {"key":"drpy_js_豆瓣","name":"豆瓣推荐","type":3,"api":"https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js","ext":"https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js"},
-    {"key":"豆瓣","name":"🔥公众号：聚玩盒","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":0},
     {"key":"site_1","name":"无尽资源","type":1,"api":"https://api.wujinapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"ext":""},
     {"key":"site_2","name":"最大资源","type":1,"api":"https://api.zuidapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"ext":""},
     {"key":"site_3","name":"量子采集","type":1,"api":"https://lzizy8.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"ext":""},
